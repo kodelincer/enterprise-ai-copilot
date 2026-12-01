@@ -2,6 +2,8 @@
 
 ## ۱۴۰۵/۰۹/۱۰ (2026-12-01)
 
+- توضیح کامل [ReSpeaker XVF3800](meeting-audio.md#respeaker) و وضعیت خرید در ایران؛ بخش جدید [چه کسی چه گفت؟](meeting-audio.md#who-said-what) با چهار سطح راه‌حل و پیشنهاد.
+
 - صفحه جدید [سخت‌افزار صوتی اتاق جلسه](meeting-audio.md): مسیر ضبط تا صورت‌جلسه، معیارهای انتخاب، پنج گزینه پیشنهادی (Jabra Speak2 75، Yealink CP900، Yamaha YVC-1000، Shure MXA310، ReSpeaker XVF3800) و گزینه‌های دیگر (Poly Sync 60، Anker PowerConf S500، صدرا ایرانیان).
 
 ## ۱۴۰۵/۰۹/۰۳ (2026-11-24)
