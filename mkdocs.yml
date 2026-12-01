@@ -72,7 +72,9 @@ nav:
       - نگهداری داده در سازمان: architecture/data-residency.md
       - اتصال به سامانه‌ها (API، Browser-use، MCP): architecture/integration.md
       - مؤلفه‌ها و فناوری‌های پیشنهادی: architecture/stack.md
-  - زیرساخت و سخت‌افزار: hardware.md
+  - زیرساخت و سخت‌افزار:
+      - نمای کلی: hardware.md
+      - سخت‌افزار صوتی اتاق جلسه: meeting-audio.md
   - یادگیری:
       - واژه‌نامه مفاهیم: learn/index.md
       - نمایه معکوس: learn/inverted-index.md
@@ -87,5 +89,6 @@ nav:
       - "متن خام: گزینه‌های فناوری": research/raw/2026-11-24-technology-choices.md
       - "متن خام: BM25": research/raw/2026-11-24-bm25.md
       - "متن خام: آموزش QMD": research/raw/2026-11-24-qmd-tutorial.md
+      - "متن خام: سخت‌افزار صوتی": research/raw/2026-12-01-meeting-audio-request.md
   - سؤالات باز: open-questions.md
   - تاریخچه تغییرات: changelog.md
