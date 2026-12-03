@@ -63,6 +63,7 @@ nav:
       - پیوست‌ها و انواع فایل: requirements/attachments.md
       - دانش حقوقی و مقرراتی: requirements/regulatory-knowledge.md
       - فازبندی و سطح اختیار: requirements/phasing.md
+      - گروه پیام‌رسان با مدیران: requirements/messenger-channel.md
   - معماری:
       - نمای کلی: architecture/overview.md
       - معماری کامل دانش (شش لایه): architecture/knowledge-architecture.md
@@ -90,5 +91,6 @@ nav:
       - "متن خام: BM25": research/raw/2026-11-24-bm25.md
       - "متن خام: آموزش QMD": research/raw/2026-11-24-qmd-tutorial.md
       - "متن خام: سخت‌افزار صوتی": research/raw/2026-12-01-meeting-audio-request.md
+      - "متن خام: گروه پیام‌رسان": research/raw/2026-12-03-messenger-group.md
   - سؤالات باز: open-questions.md
   - تاریخچه تغییرات: changelog.md

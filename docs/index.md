@@ -19,6 +19,7 @@
 | [دستیار زنده جلسه](requirements/live-copilot.md) | تحلیل هم‌زمان جلسه و نمایش پیشنهاد روی مانیتور |
 | [فازبندی](requirements/phasing.md) | پنج فاز؛ فازهای اول فقط خواندنی، اقدام (ثبت و ارجاع) در فاز ۴ |
 | [پیوست‌ها](requirements/attachments.md) | Word، Excel، PDF، اسکن فارسی، RAR، AutoCAD |
+| [گروه پیام‌رسان](requirements/messenger-channel.md) | بات دستیار در گروه بله/تلگرام معاونت و مدیران |
 | [دانش حقوقی](requirements/regulatory-knowledge.md) | اساسنامه‌ها، قوانین، مصوبات و بخشنامه‌های شورای شهر |
 | [نگهداری داده](architecture/data-residency.md) | همه‌چیز داخل سازمان جز استدلال LLM |
 | [معماری کامل دانش](architecture/knowledge-architecture.md) | شش لایه از سند اصلی تا پاسخ مستند |
